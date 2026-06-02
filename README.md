@@ -1,24 +1,18 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# support-CRM
->>>>>>> af5f4ae3ee247950ada62ffee324c2c58a40e599
-=======
 # Support CRM
->>>>>>> 4bacef2dbdc2739c26369c86886e14de73162d17
+
+A simple Customer Support / CRM project.
+
+## Features
+- Ticket creation
+- Ticket tracking
+- User management
+
+## Tech Stack
+- Frontend: (write your tech here)
+- Backend: (write your tech here)
+- Database: (if any)
+
+## How to run
+```bash
+npm install
+npm run dev
